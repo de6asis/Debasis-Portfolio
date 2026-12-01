@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0A0A;
+    color: #F5F5F5;
+    font-family: var(--font-display);
+  }
+
+  body {
+    margin: 0;
+    background-color: #0A0A0A;
+    overflow-x: hidden;
+  }
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
